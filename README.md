@@ -1,5 +1,5 @@
 # Hi there, I'm Rafael 👋
-
+![Profile Views](https://komarev.com/ghpvc/?username=rafaelf12&color=007ec6&style=flat&label=Profile%20Views)
 ## 👨‍💼 A little about myself
 
 - 📊 I'm an **Analytics Manager** working across **Data Science, Customer Experience, Market Research and Competitive Intelligence**;
