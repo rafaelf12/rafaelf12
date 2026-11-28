@@ -27,6 +27,10 @@
 
 ## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-stats-extended.vercel.app/api?username=rafaelf12&show_icons=true&theme=tokyonight&hide_border=true&hide_rank=true)
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=rafaelf12&show_icons=true&theme=tokyonight&hide_border=true&hide_rank=true&hide=stars)
+
+## 💻 Most Used Languages
 
 ![Most Used Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=rafaelf12&layout=compact&theme=tokyonight&hide_border=true)
