@@ -24,9 +24,6 @@
 
 📊 Data & Analytics | 🤖 Artificial Intelligence | 🧠 Decision Science | 🏦 Financial Services | 👥 Customer Experience | 📈 Business Strategy | 💻 Technology
 
-
-## 📊 GitHub Statistics
-
 ## 📊 GitHub Statistics
 
 ![GitHub Stats](https://github-stats-extended.vercel.app/api?username=rafaelf12&show_icons=true&theme=tokyonight&hide_border=true&hide_rank=true&hide=stars)
