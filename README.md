@@ -23,3 +23,10 @@
 ## 🚀 Interests
 
 📊 Data & Analytics | 🤖 Artificial Intelligence | 🧠 Decision Science | 🏦 Financial Services | 👥 Customer Experience | 📈 Business Strategy | 💻 Technology
+
+
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=rafaelf12&show_icons=true&theme=tokyonight&hide_border=true&hide_rank=true)
+
+![Most Used Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=rafaelf12&layout=compact&theme=tokyonight&hide_border=true)
